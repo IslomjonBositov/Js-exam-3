@@ -6,6 +6,10 @@
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .container {
   position: relative;
   max-width: 1440px;
@@ -80,6 +84,7 @@
     rgba(0, 0, 0, 0.288),
     rgba(0, 0, 0, 0)
   );
+  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -129,6 +134,10 @@ ul > li > a {
 
 header img {
   cursor: pointer;
+}
+
+#onSale {
+  scroll-margin-top: 30px;
 }
 
 .find-clothes {
@@ -218,6 +227,10 @@ header img {
   object-fit: cover;
 }
 
+#brands {
+  scroll-margin-top: 190px;
+}
+
 .brands {
   width: 100%;
   height: 122px;
@@ -228,17 +241,30 @@ header img {
   padding: 0px 100px;
 }
 
+.brands img {
+  cursor: pointer;
+  transition: transform 0.35s ease;
+}
+
+.brands img:hover {
+  transform: scale(1.05);
+}
+
 .ab-products {
   width: 100%;
   height: 745px;
   padding-top: 72px;
 }
 
+#newArr {
+  scroll-margin-top: 60px;
+}
+
 .ab-products h2 {
   text-align: center;
   font-size: 3rem;
   font-weight: 700;
-  margin-bottom: 55px;
+  margin-bottom: 35px;
 }
 
 .products {
@@ -542,6 +568,9 @@ hr {
 }
 
 @media (max-width: 600px) {
+  .ent {
+    font-size: 13px;
+  }
   .header {
     padding: 10px 15px;
   }

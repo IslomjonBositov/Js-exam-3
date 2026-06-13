@@ -80,6 +80,7 @@
     rgba(0, 0, 0, 0.288),
     rgba(0, 0, 0, 0)
   );
+  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -493,6 +494,9 @@ hr {
 }
 
 @media (max-width: 600px){
+  .ent {
+    font-size: 13px;
+  }
   .header {
     padding: 10px 15px;
   }

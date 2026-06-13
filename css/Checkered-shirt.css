@@ -80,6 +80,7 @@
     rgba(0, 0, 0, 0.288),
     rgba(0, 0, 0, 0)
   );
+  backdrop-filter: blur(10px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -492,7 +493,10 @@ hr {
   }
 }
 
-@media (max-width: 600px){
+@media (max-width: 600px) {
+  .ent {
+    font-size: 13px;
+  }
   .header {
     padding: 10px 15px;
   }
@@ -507,10 +511,10 @@ hr {
   }
 
   .clothes-info h2 {
-    font-size:  22px;
+    font-size: 22px;
   }
 
-  .info-price{
+  .info-price {
     font-size: 24px;
   }
 
@@ -535,7 +539,12 @@ hr {
     right: 2.5%;
   }
 
-  .company, .we-ha, .contacts, .help, .faq, .resources {
+  .company,
+  .we-ha,
+  .contacts,
+  .help,
+  .faq,
+  .resources {
     width: 100%;
     text-align: center;
   }
