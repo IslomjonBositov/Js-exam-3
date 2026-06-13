@@ -197,16 +197,16 @@ header img {
 }
 
 .info-price del {
-  color: #0000004D;
+  color: #0000004d;
 }
 
 .info-price span {
   font-size: 16px;
   font-weight: 500;
-  color: #FF3333;
+  color: #ff3333;
   padding: 6px 14px;
   border-radius: 62px;
-  background-color: #FF33331A;
+  background-color: #ff33331a;
 }
 
 .info-text {
@@ -245,7 +245,7 @@ header img {
   border: none;
   border-radius: 62px;
   color: #00000099;
-  background-color: #F0F0F0;
+  background-color: #f0f0f0;
   cursor: pointer;
 }
 
@@ -261,7 +261,6 @@ header img {
   margin: 0 140px;
   cursor: pointer;
 }
-
 
 .footer {
   width: 100%;
@@ -369,4 +368,200 @@ hr {
 .payments {
   margin-top: 14px;
 }
- 
+
+@media (max-width: 1024px) {
+  .ent {
+    padding: 0 20px;
+    height: auto;
+    min-height: 38px;
+  }
+
+  .header {
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    height: auto;
+    gap: 15px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .search {
+    width: 100%;
+    order: 3;
+  }
+
+  .ab-t-shirt {
+    padding: 0 20px;
+  }
+
+  .ab-clothes {
+    flex-direction: column;
+    height: auto;
+    gap: 30px;
+  }
+
+  .img-clothes {
+    width: 100%;
+    flex-direction: column-reverse;
+    height: auto;
+    gap: 14px;
+  }
+
+  .alone-clothes {
+    width: 100%;
+    height: auto;
+  }
+
+  .alone-clothes img {
+    width: 100%;
+    height: auto;
+  }
+
+  .clothes-ims {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .clothes-ims img {
+    width: 32%;
+    height: auto;
+  }
+
+  .clothes-info {
+    width: 100%;
+    height: auto;
+  }
+
+  .clothes-info h2 {
+    font-size: 28px;
+  }
+
+  .line,
+  hr[style] {
+    width: 100% !important;
+  }
+
+  .buttons {
+    width: 100%;
+    flex-wrap: wrap;
+    height: auto;
+    gap: 10px;
+  }
+
+  .booking {
+    width: 100%;
+    margin: 0;
+  }
+
+  .contacts {
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 30px;
+  }
+
+  hr,
+  .least-info {
+    width: 100%;
+    margin-top: 10px;
+    padding: 0 20px;
+  }
+
+  .least-info {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .option img {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .basket {
+    width: 80%;
+  }
+
+  .footer {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 600px){
+  .header {
+    padding: 10px 15px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .see-navigator {
+    font-size: 13px;
+    margin: 16px 0 24px 0;
+  }
+
+  .img-clothes {
+    gap: 8px;
+  }
+
+  .clothes-info h2 {
+    font-size:  22px;
+  }
+
+  .info-price{
+    font-size: 24px;
+  }
+
+  .footer {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .buttons {
+    justify-content: space-between;
+  }
+
+  .buttons button {
+    flex: 1;
+    padding: 12px 8px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .basket {
+    width: 95%;
+    right: 2.5%;
+  }
+
+  .company, .we-ha, .contacts, .help, .faq, .resources {
+    width: 100%;
+    text-align: center;
+  }
+
+  .apps {
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .least-info p {
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .payments {
+    display: none;
+  }
+}
